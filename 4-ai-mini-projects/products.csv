@@ -1,0 +1,81 @@
+product_id,category,brand,material,color,size,price,features
+P001,Backpack,Kavya Gear,Canvas,Black,25 L,2048,water resistant fabric; padded shoulder straps; laptop sleeve
+P002,Water Bottle,AquaLeaf,BPA-free Plastic,Silver,500 ml,598,dishwasher safe; double wall insulation; easy to clean; carry loop
+P003,Kurta,Kesar Lane,Linen,Indigo,S,1698,machine washable; three-quarter sleeves; mandarin collar; straight fit
+P004,Headphones,SoundArc,Aluminium,Black,On-ear,3048,volume controls; foldable design; bluetooth connectivity
+P005,Cookware,Annapurna Home,Cast Iron,Black,24 cm,3748,heat-resistant handle; pouring rim; induction base
+P006,Desk Lamp,GlowForm,Plastic,,35 cm height,2698,compact base; adjustable arm; three colour modes; touch dimmer
+P007,Backpack,Kavya Gear,Canvas,Grey,25 L,1548,two side pockets; water resistant fabric; padded shoulder straps; laptop sleeve
+P008,Water Bottle,AquaLeaf,Stainless Steel,Teal,500 ml,1248,carry loop; easy to clean; wide mouth; double wall insulation
+P009,Kurta,Rangoli Threads,Linen,Indigo,S,1348,side slits; mandarin collar; block print
+P010,Headphones,SoundArc,ABS Plastic,White,In-ear,5748,soft ear cushions; foldable design; bluetooth connectivity
+P011,Cookware,Annapurna Home,Aluminium,Black,24 cm,2498,pouring rim; even heat spread; heat-resistant handle
+P012,Desk Lamp,LumiDesk,Metal,Black,45 cm height,748,flicker-free light; usb power; adjustable arm; touch dimmer
+P013,Backpack,Kavya Gear,Nylon,Grey,35 L,1798,padded shoulder straps; water resistant fabric; front zip pocket; adjustable chest strap
+P014,Water Bottle,AquaLeaf,BPA-free Plastic,Teal,500 ml,1048,dishwasher safe; carry loop; double wall insulation; leak-proof lid
+P015,Kurta,Sri Venkateswara Heritage Handloom and Lifestyle Products Private Limited,Rayon,Mustard,L,2348,three-quarter sleeves; mandarin collar; block print; straight fit
+P016,Headphones,BeatNova,ABS Plastic,Blue,On-ear,5448,usb-c charging; foldable design; built-in microphone
+P017,Cookware,KitchenKraft,Tri-ply Stainless Steel,Silver,28 cm,1448,induction base; glass lid; heat-resistant handle; non-stick coating
+P018,Desk Lamp,LumiDesk,Metal,Wood Brown,50 cm height,2748,usb power; flicker-free light; compact base; adjustable arm
+P019,Backpack,TrailNest,Polyester,Navy Blue,20 L,1898,padded shoulder straps; front zip pocket; laptop sleeve; water resistant fabric
+P020,Water Bottle,AquaLeaf,Stainless Steel,Teal,1 L,348,leak-proof lid; dishwasher safe; double wall insulation
+P021,Kurta,Nila Weaves,,,,,
+P022,Headphones,BeatNova,Aluminium,Blue,In-ear,4998,bluetooth connectivity; volume controls; built-in microphone; soft ear cushions
+P023,Cookware,KitchenKraft,Aluminium,Black,20 cm,1848,heat-resistant handle; glass lid; induction base
+P024,Desk Lamp,BrightBay,Metal,White,50 cm height,1398,three colour modes; compact base; usb power
+P025,Backpack,TrailNest,Canvas,Navy Blue,35 L,1398,two side pockets; adjustable chest strap; front zip pocket; laptop sleeve
+P026,Water Bottle,SipWell,BPA-free Plastic,Coral,750 ml,948,double wall insulation; leak-proof lid; carry loop; dishwasher safe
+P027,Kurta,Rangoli Threads,Linen,Mustard,XL,1198,mandarin collar; straight fit; three-quarter sleeves; side slits
+P028,Headphones,BeatNova,Memory Foam,Black,On-ear,4448,bluetooth connectivity; volume controls; built-in microphone; foldable design
+P029,Cookware,Annapurna Home,Aluminium,Black,28 cm,2048,pouring rim; induction base; glass lid; heat-resistant handle
+P030,Desk Lamp,LumiDesk,Bamboo,Wood Brown,35 cm height,1448,compact base; touch dimmer; three colour modes
+P031,Backpack,UrbanPack,Polyester,Olive Green,,998,padded shoulder straps; adjustable chest strap; water resistant fabric; laptop sleeve
+P032,Water Bottle,AquaLeaf,Stainless Steel,Coral,750 ml,398,easy to clean; leak-proof lid; carry loop
+P033,Kurta,Rangoli Threads,Cotton,Maroon,S,2398,block print; side slits; mandarin collar; straight fit
+P034,Headphones,BeatNova,Memory Foam,White,In-ear,,bluetooth connectivity; volume controls; soft ear cushions; built-in microphone
+P035,Cookware,KitchenKraft,Tri-ply Stainless Steel,Red,28 cm,1298,even heat spread; heat-resistant handle; glass lid
+P036,Desk Lamp,GlowForm,Bamboo,White,45 cm height,2048,adjustable arm; flicker-free light; usb power
+P037,Backpack,TrailNest,Canvas,Navy Blue,25 L,1148,water resistant fabric; adjustable chest strap; laptop sleeve; front zip pocket
+P038,Water Bottle,SipWell,Stainless Steel,Coral,1 L,1198,carry loop; wide mouth; double wall insulation
+P039,Kurta,Rangoli Threads,Rayon,White,XL,1048,side slits; three-quarter sleeves; machine washable
+P040,Headphones,SoundArc,Aluminium,Blue,On-ear,3148,foldable design; bluetooth connectivity; usb-c charging; built-in microphone
+P041,Cookware,Annapurna Home,Tri-ply Stainless Steel,Red,28 cm,2398,heat-resistant handle; non-stick coating; glass lid; pouring rim
+P042,Desk Lamp,GlowForm,Bamboo,Wood Brown,35 cm height,1398,touch dimmer; three colour modes; compact base; usb power
+P043,Backpack,TrailNest,Canvas,Black,25 L,2398,laptop sleeve; front zip pocket; adjustable chest strap; two side pockets
+P044,Water Bottle,AquaLeaf,Glass,Silver,500 ml,1198,double wall insulation; dishwasher safe; wide mouth
+P045,Kurta,Kesar Lane,Cotton,Mustard,XL,1598,three-quarter sleeves; side slits; straight fit; machine washable
+P046,Headphones,Tunify,,Red,On-ear,4348,foldable design; volume controls; bluetooth connectivity
+P047,Cookware,KitchenKraft,Aluminium,Red,24 cm,848,even heat spread; glass lid; induction base; pouring rim
+P048,Desk Lamp,LumiDesk,Plastic,White,45 cm height,2098,adjustable arm; three colour modes; compact base; usb power
+P049,Backpack,Kavya Gear,Nylon,Olive Green,20 L,1398,adjustable chest strap; two side pockets; water resistant fabric
+P050,Water Bottle,AquaLeaf,Glass,Silver,500 ml,598,double wall insulation; dishwasher safe; carry loop; wide mouth
+P051,Kurta,Kesar Lane,Cotton,Indigo,S,1948,mandarin collar; side slits; machine washable
+P052,Headphones,BeatNova,Aluminium,White,Over-ear,3048,usb-c charging; bluetooth connectivity; built-in microphone; volume controls
+P053,Cookware,CookEase,Tri-ply Stainless Steel,Silver,24 cm,3198,even heat spread; heat-resistant handle; glass lid
+P054,Desk Lamp,BrightBay,Plastic,Wood Brown,50 cm height,1898,three colour modes; touch dimmer; usb power
+P055,Backpack,UrbanPack,Polyester,Olive Green,20 L,2448,laptop sleeve; front zip pocket; padded shoulder straps
+P056,Water Bottle,SoundArc,,,,,
+P057,Kurta,Nila Weaves,Linen,Maroon,M,2248,block print; machine washable; three-quarter sleeves
+P058,Headphones,BeatNova,ABS Plastic,Black,Over-ear,1798,foldable design; usb-c charging; built-in microphone; soft ear cushions
+P059,Cookware,Annapurna Home,Aluminium,Red,28 cm,1248,non-stick coating; pouring rim; glass lid; even heat spread
+P060,Desk Lamp,BrightBay,Bamboo,Black,45 cm height,1648,compact base; flicker-free light; three colour modes; adjustable arm
+P061,Backpack,Kavya Gear,Polyester,Olive Green,25 L,1848,water resistant fabric; adjustable chest strap; padded shoulder straps
+P062,Water Bottle,AquaLeaf,Stainless Steel,Silver,1 L,998,easy to clean; double wall insulation; dishwasher safe; leak-proof lid
+P063,Kurta,Nila Weaves,Cotton,Maroon,XL,1348,machine washable; mandarin collar; three-quarter sleeves
+P064,Headphones,SoundArc,Memory Foam,Black,In-ear,5998,foldable design; bluetooth connectivity; usb-c charging
+P065,Cookware,CookEase,Aluminium,Red,28 cm,2948,heat-resistant handle; pouring rim; even heat spread; glass lid
+P066,Desk Lamp,GlowForm,Metal,Wood Brown,35 cm height,1048,compact base; three colour modes; flicker-free light
+P067,Backpack,UrbanPack,Polyester,Navy Blue,25 L,1148,padded shoulder straps; two side pockets; adjustable chest strap; water resistant fabric
+P068,Water Bottle,SipWell,Stainless Steel,Silver,1 L,1448,leak-proof lid; carry loop; double wall insulation
+P069,Kurta,Kesar Lane,Rayon,Indigo,M,1398,straight fit; machine washable; mandarin collar
+P070,Headphones,Tunify,Memory Foam,White,On-ear,2448,bluetooth connectivity; soft ear cushions; foldable design; volume controls
+P071,Cookware,KitchenKraft,Aluminium,Black,28 cm,798,
+P072,Desk Lamp,GlowForm,Metal,Black,50 cm height,1898,flicker-free light; compact base; usb power; touch dimmer
+P073,Backpack,UrbanPack,Canvas,Grey,20 L,2198,two side pockets; adjustable chest strap; front zip pocket
+P074,Water Bottle,HydroMate,Glass,Coral,750 ml,998,dishwasher safe; double wall insulation; wide mouth
+P075,Kurta,Nila Weaves,Cotton,Mustard,M,1198,machine washable; block print; side slits
+P076,Headphones,Tunify,Aluminium,Black,On-ear,1298,soft ear cushions; usb-c charging; volume controls; bluetooth connectivity
+P077,Cookware,Annapurna Home,Tri-ply Stainless Steel,Black,20 cm,1098,even heat spread; induction base; glass lid
+P078,Desk Lamp,LumiDesk,Metal,White,45 cm height,1648,adjustable arm; compact base; touch dimmer
+P079,Backpack,UrbanPack,Nylon,Grey,35 L,3448,laptop sleeve; adjustable chest strap; padded shoulder straps; front zip pocket
+P080,Water Bottle,SipWell,Glass,Coral,750 ml,498,double wall insulation; easy to clean; wide mouth; dishwasher safe
